@@ -17,4 +17,39 @@ LOADING AND UNLOADING;
 |12|what could be size for machine which is easily operate on your warehouse?|4-7 feet wide 7-10 feet long|||***|
 |13|what colour are you looking for exterior of the machine?|Yellow,because it highlights more.|||***|  
 |14|Do you want fully automated machines or by manually work?|I want fully automated machine because it works more work in less time.|||***|
-|15|Do you want the machine to be maintenance free?|Yes,I would to have maintenance free machine.|***|||  
+|15|Do you want the machine to be maintenance free?|Yes,I would to have maintenance free machine.|***||| 
+
+ ### 1.1 Client's objective
+      step1: prepare a list of design objective 
+
+|SL.NO.|objectives|
+|---|---|
+|1|The material which are used for preparing loading and unloading machine must be safe to use.|
+|2|The loading and unloading machines must have some extra features|
+|3|The loading and unloading must be effective to use|
+|4|The loading and unloading machine functions must be easy to use|
+
+### 1.2 Prioritize the identified design objectives
+|Objectives|Safety|Cost efficiency|Easy to use|Eco friendly|Total|
+|---|---|---|---|---|---|
+|Safety|***|1|1|1|3|
+|cost efficiency|0|***|0|0|0|
+|Easy to use|0|1|***|1|2|
+|Eco friendly|0|1|1|***|2|
+
+### rank the objectives in decreasing order of value of importance and the list is as follows:
+***
+* Safe
+* Easy to use
+* Eco friendly
+* Easy to use
+Based on the information gathered through the interaction with clients, initial survey and completing phase 1.1 the problem definition is formulated as follows:
+Problem definition version 1.1:
+  
+
+
+
+
+
+
+  
