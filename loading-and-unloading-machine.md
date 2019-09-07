@@ -31,6 +31,7 @@ COMPONENTS USED IN FORKLIFT:
 the lift handle is attached to an electrical air pump at the base of the forklift. once he handle is pressed it triggers the airpump that draws the outside air through a filter and forces it into a tube reaching to the hydraulic cylinders.Air gets entrapped through the base of the cylinder that allows gases to enter without leaking them out.As the volume increases in the cylinder, pressure also increases inturn which causes the piston to move upwards. As the piston move upward there is an increase in the volume of the gas and minimizing the pressure. hence creating a physical equilibrium at the forklift height and an equivalent force from the gas the forklift load. in this way the goods are loaded and unloaded .https://youtu.be/H_iQ34OgxHI
 
 # 2)CONVEYOR BELT METHOD;
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXKpklJUYks0q4RMXXFdSiOMtgDTm2jBaDNNskG6B1kWSK_NVeDA)
 
 COMPONENTS USED IN CONVEYOR BELT METHOD:
 
@@ -51,6 +52,14 @@ scissor lifts require linear motion to supply elevation and this force is provid
 https://www.youtube.com/watch?v=cqXpUbF-EF4
 [mechanism](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQURGKE34Wiq3nhMhb8EZ64xNdDwPbTdN6JTgtq9YlTxb7BosMGgg)
 
+# 4) AUTOMATED ROBOTIC TRUCK FOR LOADING AND UNLOADING;
+![](https://www.scottautomation.com/assets/Product/Container-Loading-2.jpg)
+COMPONENTS USED IN AUTOMATED ROBOTIC TRUCK:
+
+### MECHANISM INVOLVED;
+
+the loading module is a robotized lift truck that enters trailers to deposit loads. it is equipped with a standard dual lift-truck front-end that enables it to load the full width of the trailer in a single trip.unit loads are brought to the loading module by an overhead feed conveyor that runs above the dock doors. keeping docks clear of obstacles and available for lift-truck and pedestrain traffic.
+![](https://www.ttnews.com/sites/default/files/images/articles/automated-warehouse-intellligrated-palletizer-1200.jpg)
 # what all components and sub_components do you feel are needed for your projects?list out each components with details you have found out. 
 |sl.no|components used|mechanism|links|
 |----|----|----|----|
