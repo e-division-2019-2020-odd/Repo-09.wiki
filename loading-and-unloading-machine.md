@@ -31,14 +31,14 @@ COMPONENTS USED IN FORKLIFT:
 the lift handle is attached to an electrical air pump at the base of the forklift. once he handle is pressed it triggers the airpump that draws the outside air through a filter and forces it into a tube reaching to the hydraulic cylinders.Air gets entrapped through the base of the cylinder that allows gases to enter without leaking them out.As the volume increases in the cylinder, pressure also increases inturn which causes the piston to move upwards. As the piston move upward there is an increase in the volume of the gas and minimizing the pressure. hence creating a physical equilibrium at the forklift height and an equivalent force from the gas the forklift load. in this way the goods are loaded and unloaded .https://youtu.be/H_iQ34OgxHI
 
 # 2)CONVEYOR BELT METHOD;
-![](https://raymondhandling.com/wp-content/uploads/2015/03/Belt_conveyor.jpg)
+
 COMPONENTS USED IN CONVEYOR BELT METHOD:
 
 * leg support, running belt, conveyor side frames, pulley, rollers, conveyor belt,optional inverter variable speed with on/off switch, conveyor motor.
 ###  MECHANISM INVOLVED;
 ![](https://webstore.ansi.org/images/DLP/conveyors/Belt.jpg)
-conveyor belts are basically very wide belts attached in a loop to two or more turning rotor driven by motors. as the rotor turns, the conveyor belt will turn as well due to intense friction between rotor wheel and the belt.this turning motion of the rotor causes one side of the belt to move in one direction,While the other moves in the opposite direction hence conveyor belts are used to convey products or raw material through the use of eithere frictions or mounts on the belt meant to hold the products in place as the belt moves|https://youtu.be/Id9tOAObfMU|
-
+conveyor belts are basically very wide belts attached in a loop to two or more turning rotor driven by motors. as the rotor turns, the conveyor belt will turn as well due to intense friction between rotor wheel and the belt.this turning motion of the rotor causes one side of the belt to move in one direction,While the other moves in the opposite direction hence conveyor belts are used to convey products or raw material through the use of eithere frictions or mounts on the belt meant to hold the products in place as the belt 
+https://www.youtube.com/watch?v=3VdUiSe3wUk
 #  3) SCISSOR LIFT TABLE;
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS36Az5BQnBkMWhy8eC4F5cAWO8leL-DsT5TOJ4QQj1vMesoHvORQ)
 COMPONENTS USED IN SCISSOR LIFT TABLE:
@@ -47,8 +47,8 @@ COMPONENTS USED IN SCISSOR LIFT TABLE:
 platform controls, motor.
 ###  MECHANISM INVOLVED; 
 
-scissor lifts require linear motion to supply elevation and this force is provided by a pneumatic or hydraulic actuator or a mechanical input such as a leadscrew or rack and pinion drive.scissor lifts under fluid power are preffered because a purge valve allows the lift to be lowered during a malfuction.as the motor pushes oil into the room cylinder, the hydraulic scissor lift table rises. once raised, the lift stays in place due to a check valve that keeps the oil in the hydraulic cylinder.the check valve determines the speed of the fluid release,and thus the speed of descent.  https://youtu.be/1999MoL2LNs|
-
+scissor lifts require linear motion to supply elevation and this force is provided by a pneumatic or hydraulic actuator or a mechanical input such as a leadscrew or rack and pinion drive.scissor lifts under fluid power are preffered because a purge valve allows the lift to be lowered during a malfuction.as the motor pushes oil into the room cylinder, the hydraulic scissor lift table rises. once raised, the lift stays in place due to a check valve that keeps the oil in the hydraulic cylinder.the check valve determines the speed of the fluid release,and thus the speed of descent.  
+https://www.youtube.com/watch?v=cqXpUbF-EF4
 [mechanism](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQURGKE34Wiq3nhMhb8EZ64xNdDwPbTdN6JTgtq9YlTxb7BosMGgg)
 
 # what all components and sub_components do you feel are needed for your projects?list out each components with details you have found out. 
