@@ -43,8 +43,9 @@ LOADING AND UNLOADING;
 * Easy to use
 * Eco friendly
 * Easy to use
-Based on the information gathered through the interaction with clients, initial survey and completing phase 1.1 the problem definition is formulated as follows:
-Problem definition version 1.1:
+
+### Based on the information gathered through the interaction with clients, initial survey and completing phase 1.1 the problem definition is formulated as follows:
+### Problem definition version 1.1:
   
 
 
