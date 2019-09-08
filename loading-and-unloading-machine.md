@@ -60,7 +60,11 @@ COMPONENTS USED IN AUTOMATED ROBOTIC TRUCK:
 
 the loading module is a robotized lift truck that enters trailers to deposit loads. it is equipped with a standard dual lift-truck front-end that enables it to load the full width of the trailer in a single trip.unit loads are brought to the loading module by an overhead feed conveyor that runs above the dock doors. keeping docks clear of obstacles and available for lift-truck and pedestrain traffic.
 ![](https://www.ttnews.com/sites/default/files/images/articles/automated-warehouse-intellligrated-palletizer-1200.jpg)
-# what all components and sub_components do you feel are needed for your projects?list out each components with details you have found out. 
+
+https://www.youtube.com/watch?v=mhmMnr4wMBM
+
+# what all components and sub_components do you feel are needed for your projects?list out each components with details you have found out.
+
 |sl.no|components used|mechanism|links|
 |----|----|----|----|
 |1|arduino mega|it is an open source micro controller which can be programmed|www.forum.arduino.cc|
