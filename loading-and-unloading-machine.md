@@ -72,7 +72,7 @@ https://www.youtube.com/watch?v=mhmMnr4wMBM
 |3|servo motor ![](https://rukminim1.flixcart.com/image/832/832/jabdw280/learning-toy/4/g/z/set-of-2-sg90-servo-motor-easy-electronics-original-imaezwyayugtgf3m.jpeg?q=70) |it is a actuator that allows for precise control of angular or linear velocity and accleration| https://www.youtube.com/watch?v=LXURLvga8bQ |
 |4|stepper motor ![](http://cdn.shopify.com/s/files/1/2437/1859/products/StepperMotorWithDriver_1200x1200.JPG?v=1517690710) |motor with a special arrangement of coils that allows you to turn a fraction of degree by sending a pulses to the motor| https://www.youtube.com/watch?v=eyqwLiowZiU  |
 |5|stepper motors driver ULN2003 ![](https://ae01.alicdn.com/kf/HTB1GbHBbDZRMeJjSspkq6xGpXXaG/28BYJ-48-5V-4-phase-Stepper-Motor-Driver-Board-ULN2003-1-x-Stepper-motor-1x-ULN2003.jpg) |to drivehigh current loads using digital logic circuits like arduino|https://www.youtube.com/watch?v=B86nqDRskVU|
-|6|circuit board ![](https://sites.ualberta.ca/~jhoover/ArduinoIntro/image/Lab_SOS01_Uno.jpg) |base plate insulating material separated from the conductive copper foil surface layer.|
+|6|circuit board ![](https://sites.ualberta.ca/~jhoover/ArduinoIntro/image/Lab_SOS01_Uno.jpg) |base plate insulating material separated from the conductive copper foil surface layer.| https://www.youtube.com/watch?v=Iy7DY2UbHvM|
 
 # make sure that the information you collect are recent enough.
 as per the survey the information is collected are of the year 2019-2020.
