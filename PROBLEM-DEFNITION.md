@@ -55,7 +55,7 @@
 ### 1.2 IDENTIFY CONSTRAINTS
    1. Size of the bot: must be compact and of appropriate size
    2. weight :must be suited for loading and unloading process
-   3. Duration :must minimize the time 
+   3. Duration :must minimize the time
    
 ### Problem definition 1.2
 
@@ -69,7 +69,7 @@ Designing a loading and unloading bot which must safe to Use and Efficient to us
 
 ### Problem definition
 
- Designing a loading and unloading bot which must be safe to use and efficient to use. It must be compact and of appropriate size and must be attractive.It's weight must be suited for the process and  It should have a buzzer which indicates whether the  goods exceed the weight limit.It must have some extra features like estimating the remaining time of loading or unloading and be cost efficient and eco friendly. It should be able to rotate 360 degrees and it should count the number of products loaded or unloaded and it should also stick bills on the products loaded or unloaded. 
+ Designing a loading and unloading bot which must be safe to use and efficient to use. It must be compact and of appropriate size and must be attractive.It's weight must be suited for the process and  It should have a buzzer which indicates whether the  goods exceed the weight limit.It must have some extra features like estimating the remaining time of loading or unloading and be cost efficient and eco friendly. It should be able to rotate 360 degrees and it should count the number of products loaded or unloaded and it should also stick bills on the products loaded or unload. 
 
   
 
