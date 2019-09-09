@@ -24,11 +24,6 @@
 |14|Do you want fully automated machines or by manually work?|I want fully automated machine because it does more work in less time.|✔||
 |15|Do you want the machine to be maintenance free?|Yes,I would to have maintenance free machine.|✔||| 
 
-FOLLOWING WAS THE INFORMATION OBTAINED THROUGH BASIC RESEARCH AND CUSTOMER INTERACTION:
-
-|observation|outcomes|
-|----|----|
-|
 
  ### 1.1 Client's objective
       step1: prepare a list of design objective 
