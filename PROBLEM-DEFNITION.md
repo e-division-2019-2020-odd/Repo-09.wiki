@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|
 |1|How compact should the loading and unloading machine be?|Length=1.5 feet, breadth=1.5 feet, height=1.5 feet|||✔|
 |2|What will be the budget?|RS 3500||✔||
-|3|Do you need any alarm or buzzer which indicates weather the goods exceed the limit?|Yes, it can increase the life of machine||✔||
+|3|Do you want a machine which could set products in a sequence pattern|Yes,it would be beneficial for me as could save time ||✔||
 |4|Do you want soundfree machine|Yes, it should be ecofriendly|✔|||
 |5|What should be the weight that the machine has to load and unload?|5 kg|||✔|   
 |6|Do you want a battery backup?|Yes, i want battery backup around 3 hours|✔|||
