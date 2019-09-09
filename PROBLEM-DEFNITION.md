@@ -28,7 +28,7 @@ FOLLOWING WAS THE INFORMATION OBTAINED THROUGH BASIC RESEARCH AND CUSTOMER INTER
 
 |observation|outcomes|
 |----|----|
-
+|
 
  ### 1.1 Client's objective
       step1: prepare a list of design objective 
