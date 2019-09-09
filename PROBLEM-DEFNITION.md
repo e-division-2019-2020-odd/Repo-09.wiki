@@ -19,7 +19,7 @@
 |9|Do you want a function in your machine which includes the counting of products automatically which is stored in a warehouse by a machine?|Yes,it makes easy to work and gets the correct data of the product.||✔|
 |10|What could be quantity which must be uploaded in one time?|In one time 2-3 boxes.|||✔|  
 |11|Is there sticking of bills on boxes while loading to transport?|Yes, the bill allows the transportation of goods to respective places.||✔||
-|12|what could be size for machine which is easily operate on your warehouse?|1/2 feet wide 1-2 feet long|||✔|
+|12|what could be size for machine which is easily operated |1/2 feet wide  and 2 feet long|||✔|
 |13| do you want the machine to be static or mobile| it should be static|✔||| 
 |14|Do you want fully automated machines or by manually work?|I want fully automated machine because it does more work in less time.|✔||
 |15|Do you want the machine to be maintenance free?|Yes,I would to have maintenance free machine.|✔||| 
