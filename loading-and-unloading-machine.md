@@ -1,4 +1,4 @@
-# "LOADING AND UNLOADING MACHINE"
+# "GATHERING PERTINENT INFORMATION"
 ## need statement:
 one of the warehouses in your town likes to go for automation of loading and unloading of goods. you have to design a machine that detects when a goods vehicle is parked and then loads or unloads the goods as per the requirement.  
 ## the actual problem:
