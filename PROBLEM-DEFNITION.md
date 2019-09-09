@@ -9,7 +9,7 @@
 |---|---|---|---|---|---|
 |1|What kind of machine do you want?|a machine which can load and unload goods|✔|
 |2|How compact should the loading and unloading machine be?|Length=1.5 feet, breadth=1.5 feet, height=1.5 feet|||✔|
-|3|What will be the budget?|RS 3500||✔||
+|3|What will be the budget?|RS 3500|||✔|
 |4|what kind of goods do you want to load and unload?|a biscuit box |✔|||
 |4|Do you want soundfree machine|Yes, it should be ecofriendly|✔|||
 |5|What should be the weight that the machine has to load and unload?|5 kg|||✔|   
