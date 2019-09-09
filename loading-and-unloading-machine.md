@@ -42,6 +42,8 @@ conveyor belts are basically very wide belts attached in a loop to two or more t
 https://www.youtube.com/watch?v=3VdUiSe3wUk
 #  3) SCISSOR LIFT TABLE;
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS36Az5BQnBkMWhy8eC4F5cAWO8leL-DsT5TOJ4QQj1vMesoHvORQ)
+
+
 COMPONENTS USED IN SCISSOR LIFT TABLE:
 
 * Chassie, pothole protection system, platform, scissor arms safety prop wheels, stabilizer, ram cylinder,ground controls,
@@ -54,6 +56,8 @@ https://www.youtube.com/watch?v=cqXpUbF-EF4
 
 # 4) AUTOMATED ROBOTIC TRUCK FOR LOADING AND UNLOADING;
 ![](https://www.scottautomation.com/assets/Product/Container-Loading-2.jpg)
+
+
 COMPONENTS USED IN AUTOMATED ROBOTIC TRUCK:
 
 ### MECHANISM INVOLVED;
