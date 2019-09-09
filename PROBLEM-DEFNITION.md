@@ -45,10 +45,10 @@ FOLLOWING WAS THE INFORMATION OBTAINED THROUGH BASIC RESEARCH AND CUSTOMER INTER
 ### 1.2 Prioritize the identified design objectives
 |Objectives|Safety|Cost efficiency|Easy to use|Eco friendly|Total|
 |---|---|---|---|---|---|
-|Safety|❌|1|1|1|3|
-|cost efficiency|0|❌|0|0|0|
+|Safety|❌|1|1|1|4|
+|cost efficiency|0|❌|0|0|1|
 |Easy to use|0|1|❌|1|2|
-|Eco friendly|0|1|1|❌|2|
+|Eco friendly|0|1|1|❌|3|
 
 ### rank the objectives in decreasing order of value of importance and the list is as follows:
 ***
