@@ -59,7 +59,7 @@ https://www.youtube.com/watch?v=cqXpUbF-EF4
 
 
 COMPONENTS USED IN AUTOMATED ROBOTIC TRUCK:
-
+motor, dynamo, starter, battery,robotic arm,engine, spacer,bearing unit.
 ### MECHANISM INVOLVED;
 
 the loading module is a robotized lift truck that enters trailers to deposit loads. it is equipped with a standard dual lift-truck front-end that enables it to load the full width of the trailer in a single trip.unit loads are brought to the loading module by an overhead feed conveyor that runs above the dock doors. keeping docks clear of obstacles and available for lift-truck and pedestrain traffic.
