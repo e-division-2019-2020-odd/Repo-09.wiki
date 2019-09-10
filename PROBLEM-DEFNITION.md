@@ -27,3 +27,10 @@
 ### 2. Biscuit boxes are the type of goods which has to be loaded and unloaded.
 ### 3. The machine should be semi-automated.
 ### 4. Designing of machine should be cheap.
+
+|Objectives|Obey Commands|Small Sized|Semi-Automated|Low Cost|Total|
+|---|---|---|---|---|---|
+|Obey Commands|***|1|1|1|3|
+|Small Sized|0|***|1|1|2|
+|Semi-Automated|0|0|***|1|1|
+|Low Cost|0|0|0|***|0|
