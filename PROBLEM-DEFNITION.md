@@ -28,9 +28,9 @@
 ### 3. The machine should be semi-automated.
 ### 4. Designing of machine should be cheap.
 
-|Objectives|Obey Commands|Small Sized|Semi-Automated|Low Cost|Total|
+|Objectives|Requirement|Biscuit boxes|Semi-Automated|Low Cost|Total|
 |---|---|---|---|---|---|
-|Obey Commands|***|1|1|1|3|
-|Small Sized|0|***|1|1|2|
+|Requirement|***|1|1|1|3|
+|Biscuit boxes|0|***|1|1|2|
 |Semi-Automated|0|0|***|1|1|
 |Low Cost|0|0|0|***|0|
