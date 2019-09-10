@@ -84,11 +84,12 @@ as per the survey the information is collected are of the year 2019-2020.
 ## REFERENCES:
  https://en.wikipedia.org/wiki/Forklift
  https://torcanlift.com/what-is-forklift-working-mechanism-where-it-is-used/
+ https://www.youtube.com/watch?v=95kb-PcPYsM
  https://en.wikipedia.org/wiki/Conveyor_belt
  https://www.thomasnet.com/articles/materials-handling/understanding-conveyor-systems/
  https://www.youtube.com/watch?v=JNsSEu_op3o
  https://www.globalspec.com/learnmore/material_handling_packaging_equipment/material_handling_equipment/scissor_lifts
  https://www.youtube.com/watch?v=cqXpUbF-EF4
-
-
+ https://www.youtube.com/watch?v=8wngL0BnF_4
+ https://www.youtube.com/watch?v=UeEB-nmMrBw
   
