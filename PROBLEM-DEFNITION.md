@@ -22,8 +22,8 @@
  ## 1.1 Identify client's objective
 
 ##  Step-1: Prepare a list of design objectives.
-|---|---|
-|1.|The machine should load and unload the goods as per the requirement.|
-|2.|Biscuit boxes are the type of goods which has to be loaded and unloaded.|
-|3.|The machine should be semi-automated.|
-|4.||Designing of machine should be cheap. |
+
+ ### 1. The machine should load and unload the goods as per the requirement.
+### 2. Biscuit boxes are the type of goods which has to be loaded and unloaded.
+### 3. The machine should be semi-automated.
+### 4. Designing of machine should be cheap.
