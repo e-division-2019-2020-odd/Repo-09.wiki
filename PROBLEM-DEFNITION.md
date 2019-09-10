@@ -18,7 +18,8 @@
 |9|Do you want the machine to be mobile or static|It should be mobile||✔||
 |10|What should be the cost of designing the machine|It should be cheap|✔|||
 |11|Do you want the machine to sense when the goods are arrived|Yes, the machine should sense when the goods have arrived||✔||   
-
+|12|Do you want your machine to work efficiently(Do more work in less time)?|Yes, it could save my time|***|||
+ 
  ## 1.1 Identify client's objective
 
 ##  Step-1: Prepare a list of design objectives.
@@ -27,10 +28,12 @@
 ### 2. Biscuit boxes are the type of goods which has to be loaded and unloaded.
 ### 3. The machine should be semi-automated.
 ### 4. Designing of machine should be cheap.
+### 5. It should be efficient in the process of loading and unloading.
 
-|Objectives|Requirement|Biscuit boxes|Semi-Automated|Low Cost|Total|
-|---|---|---|---|---|---|
-|Requirement|***|1|1|1|3|
-|Biscuit boxes|0|***|1|1|2|
-|Semi-Automated|0|0|***|1|1|
-|Low Cost|0|0|0|***|0|
+|Objectives|Requirement|Load and unload Biscuit boxes|Semi-Automated|Low Cost|Efficiency|Total|
+|---|---|---|---|---|---|---|
+|Requirement|***|1|1|1|1|4|
+|Load and unload Biscuit boxes|0|***|1|1|1|3|
+|Semi-Automated|0|0|***|1|0|1|
+|Low Cost|0|0|0|***|0|0|
+|Efficiency|0|0|1|1|***|2|
