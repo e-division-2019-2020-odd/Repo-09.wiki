@@ -1,14 +1,16 @@
 #  PROBLEM DEFINITION
+
+Design a machine that loads  and unloads the biscuit boxes as per the requirement. It should be more efficient in its work so that the time in loading and unloading could be saved. It should be automated and cost efficient (less than 3500 RS). The machine should be designed using a light weighted material like electromechanical devices, it should be of the size 1.5 feet by 1.5 feet by 1.5 feet which could lift the goods of 200 gm to a height of 7 inches. Quantity of goods that has to be loaded and unloaded at one time would be one box. It should be a mobile machine which senses the arrival of the goods that has to be loaded and unloaded as per the requirement.
 ***
 
 ## INPUTS AND OUTPUTS
 ***
 |SL.NO.|INPUT|OUTPUT|
 |---|---|---|
-|1|||
-|2|||
-|3|||
-|4|||
+|1| Electrical energy| Mechanical energy|
+|2| Information to load or unload goods| Goods are loaded and unloaded|
+|3|User push buttons| DC motor starts|
+|4|Goods|Picking and placing it|
 
 ## BLACK BOX SKETCH
 
