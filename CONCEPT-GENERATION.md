@@ -19,8 +19,8 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 
 |SL.NO.|FUNCTIONS|
 |---|---|
-|1||
-|2||
+|1|It should sense the arrival of the goods.  |
+|2|It should pick and place the goods.|
 |3||
 |4||
 |5||
