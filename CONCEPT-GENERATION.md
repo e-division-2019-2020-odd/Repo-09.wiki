@@ -45,5 +45,6 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 |4.Control the speed of the machine|Potentiometer|Aurdino|Remote control|Buttons|
 |5.Acknowledgement|Alarm|Beep sound|Light indication|Displaying the message|
 
-DESIGN 1
+## DESIGN 1
 
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/team%209%20%20%20%201.jpg)
