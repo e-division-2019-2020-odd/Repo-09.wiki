@@ -37,7 +37,7 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---|---|---|---|---|
-|1.|||||
-|2.|||||
+|1.|IR sensor|Ultrasonic sensor|path detection||
+|2.|Hoist|fork|||
 |3.|||||
 |4.|||||
