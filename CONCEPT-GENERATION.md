@@ -20,13 +20,13 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 |SL.NO.|FUNCTIONS|
 |---|---|
 |1|It should sense the arrival of the goods.  |
-|2|It should pick and place the goods.|
-|3|Quantity of the goods that should be loaded and unloaded would be 1 box at a time|
-|4|The loading and unloading machine should be mobile.|
-|5|Vary speed of machine depending on number of goods to be loaded or unloaded|
-|6|The machine should be easily accessed by smartphones.|
-|7|It should be omnidirectional motion.|
-|8|Identifying distance of obstacle from the machine.|
+|2|It should store the product.|
+|3| Lifting the product.|
+|4| Moving the product.|
+|5|Controlling the speed of the machine.|
+|6|Holding the product.|
+|7|Putting down the product.|
+
 
 ## FUNCTION TREE
 
