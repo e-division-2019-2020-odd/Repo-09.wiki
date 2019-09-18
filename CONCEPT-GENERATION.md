@@ -53,7 +53,9 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/team%209%20%20%20%20%202.jpg)
 
-DESIGN 3
+## DESIGN 3
+
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/team%209%20%20%20%203.jpg)
 
 
 
