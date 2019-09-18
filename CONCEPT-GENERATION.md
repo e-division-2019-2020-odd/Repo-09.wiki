@@ -39,7 +39,9 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---|---|---|---|---|
-|1.|IR sensor|Ultrasonic sensor|path detection||
-|2.|Hoist|fork|||
-|3.|||||
-|4.|||||
+|1.Sensing|IR sensor|Ultrasonic sensor|path detection||
+|2.Lifting|Hoist|fork|Crane|Doser|
+|3.Moving the machine|Wheels|Balls|Fiber wheel|Bearing|
+|4.Control the speed of the machine|Potentiometer|Aurdino|Remote control||
+|5.Puttingdown the product|Hoist|Fork|Crane|Doser|
+|6.Storing the produce|Container|Conveyor belt|Fork|Table| 
