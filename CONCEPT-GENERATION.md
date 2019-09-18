@@ -44,3 +44,6 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 |3.Moving the machine|Wheels|Balls|Caterpillar Wheels|Bearing|
 |4.Control the speed of the machine|Potentiometer|Aurdino|Remote control|Buttons|
 |5.Acknowledgement|Alarm|Beep sound|Light indication|Displaying the message|
+
+DESIGN 1
+
