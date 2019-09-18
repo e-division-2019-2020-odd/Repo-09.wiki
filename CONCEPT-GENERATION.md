@@ -13,6 +13,7 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 |4|Goods|Picking and placing it|
 
 ## BLACK BOX SKETCH
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/satyam.PNG?raw=true)
 
 ##   FUNCTION OF THE SYSTEM
 ***
