@@ -35,6 +35,8 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 
 ## GLASS BOX REPRESENTATION
 
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/Team%209.PNG)
+
 ## MORPHOLOGICAL CHART
 
 |FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
