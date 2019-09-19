@@ -31,7 +31,7 @@ Design a machine that loads  and unloads the biscuit boxes as per the requiremen
 
 ## FUNCTION TREE
 
-![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/satyam%202.PNG)
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/Team%209%20%20%20111.PNG)
 
 ## GLASS BOX REPRESENTATION
 
