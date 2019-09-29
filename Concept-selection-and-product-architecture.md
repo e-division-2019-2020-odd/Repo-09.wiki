@@ -25,7 +25,7 @@
 |-Score|17|23|0|6|
 |Total|-3|-6|0|29|
 
-The Design idea selected is Design 4.
+## The Design idea selected is Design 4.
 
 
 ## JUSTIFICATION
