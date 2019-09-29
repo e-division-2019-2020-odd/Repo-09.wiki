@@ -52,17 +52,31 @@ The Design idea selected is Design 4.
 
 ### Clustering of Functions and Sub-Functions into sub-system in glass box and functional tree:
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/satyam%203.png?raw=true)
+
+
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/Team%209.PNG)
 
 
 
-6.Identified List of Sub-system:
+### 6.Identified List of Sub-system:
 
 |Sl.No|Input|
 |---|---|
 |1|Sensing|
 |2|Lifting the Product|
 |3|Moving the Machine|
+
+### 7: Functional Tree Vs Component hierarchy
+
+
+|FUNCTION|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
+|---|---|---|---|---|
+|1.Sensing|IR sensor|Ultrasonic sensor|path detection|pressure sensor|
+|2.Lifting|Hoist|fork|Electromagnetic Crane|Conveyor belt|
+|3.Moving the machine|Wheels|Balls|Caterpillar Wheels|Bearing|
+|4.Control the speed of the machine|Potentiometer|Aurdino|Remote control|Buttons|
+|5.Acknowledgement|Alarm|Beep sound|Light indication|Displaying the message|
+
 
 
 
