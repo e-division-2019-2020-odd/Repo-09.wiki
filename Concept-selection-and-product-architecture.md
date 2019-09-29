@@ -52,6 +52,19 @@ The Design idea selected is Design 4.
 
 ### Clustering of Functions and Sub-Functions into sub-system in glass box and functional tree:
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/satyam%203.png?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/Team%209.PNG)
+
+
+
+6.Identified List of Sub-system:
+
+|Sl.No|Input|
+|---|---|
+|1|Sensing|
+|2|Lifting the Product|
+|3|Moving the Machine|
+
+
 
 
 
