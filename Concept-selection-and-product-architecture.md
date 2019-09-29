@@ -50,6 +50,10 @@ The Design idea selected is Design 4.
 ||Cost|++|The construction of this design is cost efficient as the parts required are available for lesser cost|
 
 
+### Clustering of Functions and Sub-Functions into sub-system in glass box and functional tree:
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/satyam%203.png?raw=true)
+
+
 
 
 
