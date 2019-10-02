@@ -54,9 +54,6 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/satyam%203.png?raw=true)
 
 
-![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/Team%209.PNG)
-
-
 
 ### 6.Identified List of Sub-system:
 
