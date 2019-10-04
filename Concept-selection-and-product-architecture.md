@@ -32,7 +32,7 @@
 
 |Design: Idea No.| Objective|Score given| Justification|
 |---|---|---|---|
-|1|Loading and unloading|+|Loading and unloading is safer in this design as the goods are held safely between the rubber pads,and a safety case is attached for the delicate goods |
+|1|Loading and unloading|+|Loading and unloading is safer in this design as the goods are held safely between the rubber pads|
   ||Efficiency|-|Its efficiency is not good as it consume more energy for less amount of work|
   ||Automated|+||
   ||Cost|--|The cost of construction of this design is more compared to the other design|
@@ -44,8 +44,8 @@
 ||Efficiency|Datum||
 ||Automated|Datum||
 ||Cost|Datum||
-|4|Loading and unloading|++|The process of loading and unloading method is very good in this design as compared to the datum|
-||Efficiency|+|Efficiency for loading and unloading is good as the power consumed is comparitively less|
+|4|Loading and unloading|++|The process of loading and unloading method is very good in this design as compared to the datum,as the goods is been hold in the safety case for delicate materials |
+||Efficiency|+|Efficiency for loading and unloading is good as the power consumed is comparatively less|
 ||Automated||
 ||Cost|++|The construction of this design is cost efficient as the parts required are available for lesser cost|
 
