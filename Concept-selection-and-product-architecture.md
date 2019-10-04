@@ -46,7 +46,7 @@
 ||Cost|Datum||
 |4|Loading and unloading|++|The process of loading and unloading method is very good in this design as compared to the datum,as the goods is been hold in the safety case for delicate materials |
 ||Efficiency|+|Efficiency for loading and unloading is good as the power consumed is comparatively less|
-||Automated||
+||Automated|++||
 ||Cost|++|The construction of this design is cost efficient as the parts required are available for lesser cost|
 
 
