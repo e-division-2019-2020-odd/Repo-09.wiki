@@ -32,8 +32,8 @@
 
 |Design: Idea No.| Objective|Score given| Justification|
 |---|---|---|---|
-|1|Loading and unloading|+|Loading and unloading is safer in this design as the goods are held safely between the rubber pads|
-  ||Efficiency|-|Its efficiency is not goods as it consume more energy for less amount of work|
+|1|Loading and unloading|+|Loading and unloading is safer in this design as the goods are held safely between the rubber pads,and a safety case is attached for the delicate goods |
+  ||Efficiency|-|Its efficiency is not good as it consume more energy for less amount of work|
   ||Automated|+||
   ||Cost|--|The cost of construction of this design is more compared to the other design|
 |2|Loading and unloading|-|The loading and unloading is not safe in this design as the goods are not protected when they are placed on the forks|
