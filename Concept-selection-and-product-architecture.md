@@ -1,25 +1,22 @@
 ##   Prioritised objectives
 
-1. Loading and unloading
+1. Automated Loading and unloading
 2. Efficiency
-3. Automated
-4. Cost
+3. Cost
 
  Assign Weightage for the stated objectives:
 
 |Obectives|Weightage|
 |---|---|
-|Loading and unloading|9|
+| Automated Loading and unloading|9|
 |Efficiency|7|
-|Automated|6|
 |Cost|5|
 
 # PUGH Chart
 |Objectives|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |---|---|---|---|---|
-|Loading and Unloading|+|-|Datum|++|
+|Automated Loading and Unloading|+|-|Datum|++|
 |Efficiency|-|--|Datum|+|
-|Automated|+|++|Datum|-|
 |Cost|-|+|Datum|++|
 |+Score|14|17|0|35|
 |-Score|17|23|0|6|
@@ -32,21 +29,17 @@
 
 |Design: Idea No.| Objective|Score given| Justification|
 |---|---|---|---|
-|1|Loading and unloading|+|Loading and unloading is safer in this design as the goods are held safely between the rubber pads|
+|1|Automated Loading and unloading|+|Loading and unloading is safer in this design as the goods are held safely between the rubber pads|
   ||Efficiency|-|Its efficiency is not good as it consume more energy for less amount of work|
-  ||Automated|+||
   ||Cost|--|The cost of construction of this design is more compared to the other design|
-|2|Loading and unloading|-|The loading and unloading is not safe in this design as the goods are not protected when they are placed on the forks|
+|2|Automated Loading and unloading|-|The loading and unloading is not safe in this design as the goods are not protected when they are placed on the forks|
 ||Efficiency|--|The efficiency is very poor as for the same amount of work to be done there is more power consumption than the other design|
-||Automated|++||
 ||Cost|+|The cost of construction of this design is moderate as compared to the other design|
-|3|Loading and Unloading|Datum|
+|3|Automated Loading and Unloading|Datum|
 ||Efficiency|Datum||
-||Automated|Datum||
 ||Cost|Datum||
-|4|Loading and unloading|++|The process of loading and unloading method is very good in this design as compared to the datum,as the goods is been hold in the safety case for delicate materials |
+|4|Automated Loading and unloading|++|The process of loading and unloading method is very good in this design as compared to the datum,as the goods is been hold in the safety case for delicate materials |
 ||Efficiency|+|Efficiency for loading and unloading is good as the power consumed is comparatively less|
-||Automated|++||
 ||Cost|++|The construction of this design is cost efficient as the parts required are available for lesser cost|
 
 
