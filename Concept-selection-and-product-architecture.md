@@ -18,9 +18,9 @@
 |Automated Loading and Unloading|+|-|Datum|++|
 |Efficiency|-|--|Datum|+|
 |Cost|-|+|Datum|++|
-|+Score|14|17|0|35|
-|-Score|17|23|0|6|
-|Total|-3|-6|0|29|
+|+Score|9|5|0|33|
+|-Score|12|23|0|0|
+|Total|-3|-18|0|33|
 
 ## The Design idea selected is Design 4.
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/New%20Doc%202019-10-05%2021.04.08_1.jpg)
