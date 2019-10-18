@@ -13,3 +13,6 @@
 |8|breadboard|plastic|-|1|
 |9|tongs|acrylic sheet|-|1|
 |10|bluetooth module|-|-|1|
+
+## FLOW CHART
+
