@@ -6,7 +6,7 @@
 |1|wheels|plastic wheels|tough, high strength|4|
 |2|chassis|steel|tough(200*100*10)mm|1|
 |3|clamp|steel|tough(50*40*10)mm|4|
-|4|DC motor|-|12V,10 rpm|4|
+|4|DC motor|-|12V,30 rpm,60 rpm|4,1|
 |5|micro controller|arduino mega 2560|-|1|
 |6|IR sensor|-|-|3|
 |7|two way relay module|-|-|2|
