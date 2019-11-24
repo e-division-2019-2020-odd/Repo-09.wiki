@@ -3,8 +3,21 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%2011.jpeg)
 
+### BILL OF MATERIAL:
 
+|----|----|----|----|
 
+| sprint no. | Sl no. | name of consumables | specification and quantity |
+
+|1|1|5mm acrylic sheet|40 cm*30 cm|
+
+||2|DC motor|4|
+
+||3|bluetooth module|1|
+
+||4|nut|4|
+
+||bolt|m4 bolt| 
 
 
 
