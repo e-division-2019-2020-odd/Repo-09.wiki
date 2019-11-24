@@ -1,3 +1,8 @@
+### SPRINT 1
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%201.jpeg)
+
+
+
 # MOTOR SIZING:
 
 ## Weight distributed on each wheel;
