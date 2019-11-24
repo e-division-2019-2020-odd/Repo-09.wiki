@@ -4,3 +4,6 @@
 ## Fabrication plan:
 
 The fabrication of this sub-system involves the usage of 4 DC motors for the movement of the bot and the chassis is built using acrylic sheet using laser cutting.
+
+
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%201.jpeg?raw=true)
