@@ -1,7 +1,28 @@
-### SPRINT 1
+### A]  SPRINT 1
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%201.jpeg)
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%2011.jpeg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # MOTOR SIZING:
 
