@@ -5,9 +5,9 @@
 
 ### BILL OF MATERIAL:
 
-|----|----|----|----|
-
 | sprint no. | Sl no. | name of consumables | specification and quantity |
+
+|----|----|----|----|
 
 |1|1|5mm acrylic sheet|40 cm*30 cm|
 
