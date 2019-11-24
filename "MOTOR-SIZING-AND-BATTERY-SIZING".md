@@ -1,0 +1,55 @@
+# MOTOR SIZING:
+
+## Weight distributed on each wheel;
+
+### Nuts                   :10 grams
+
+### servo motor SG90           :55 grams
+
+### wires                      :15 grams
+
+### screws                     :20 grams
+
+## Total weight on each wheel :100  grams    
+
+## Other components;
+
+ ### Battery    :45 grams
+
+ ### Arduino board  :25 grams
+
+ ### IR sensor      :8  grams
+
+ ### Bread board    :39  grams
+
+###  Body(chassis)  :272  grams
+
+###  DC motor       :100  grams
+
+## Total weight   :489  grams
+
+## Force=m*weight
+
+# m=co-efficient of friction
+
+### Force=0.5*489
+
+## Force=244.5  grams/cm
+
+## Torque=Force*radius
+
+### Torque=0.25*0.5
+
+### Torque=0.125  grams/cm
+
+## As per the above calculations the required motor is of 45 RPM:
+
+## As per the above calculations the required Battery is of 12 V:
+
+
+
+
+
+
+
+
