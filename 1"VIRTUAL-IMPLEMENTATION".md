@@ -4,6 +4,9 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%2011.jpeg)
 
 # B] CIRCUIT DIAGRAM:
+## SPRINT 1;
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%201%20new.jpeg)
+## SPRINT 2;
 
 
 
