@@ -3,41 +3,31 @@
 
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/sprint%2011.jpeg)
 
-### BILL OF MATERIAL:
+# B] CIRCUIT DIAGRAM:
+
+
+
+  # C] BILL OF MATERIAL:
 
 | sprint no. | Sl no. | name of consumables | specification and quantity |
-
 |----|----|----|----|
-
 |1|1|5mm acrylic sheet|40 cm*30 cm|
-
 ||2|DC motor|4|
-
 ||3|bluetooth module|1|
-
 ||4|nut|4|
-
-||bolt|m4 bolt| 
-
-
-
-
-
-
-
-
-
-
+||5|bolt|m4 bolt| 
+||6| 2 channel relay module|2|
+|2|1|6mm nylon pipe|10 cm|
+||2|8mm nylon pipe|10 cm|
+||3|15 mm M4 bolt|25|
+||4|20 mm M5 nut|20|
+||5|6 mm washer|35|
+||6|5 mm acrylic sheet|26 cm*5 cm|
+||7|4 mm acrylic sheet|12 cm *7 cm|
+||8|4 mm acrylic sheet|5 cm*5 cm|
 
 
-
-
-
-
-
-
-
-# MOTOR SIZING:
+# D]  MOTOR SIZING:
 
 ## Weight distributed on each wheel;
 
