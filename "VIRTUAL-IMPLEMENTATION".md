@@ -20,4 +20,5 @@
 
 ## complete circuit
 
-![1](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/circuit%20daigram.jpg?raw=true)
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/SPRINT%202%20NEW.jpeg)
+
