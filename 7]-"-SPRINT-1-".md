@@ -6,6 +6,12 @@
 
 The fabrication of this sub-system involves the usage of 4 DC motors for the movement of the bot and the chassis is built using acrylic sheet using laser cutting.
 
+## Interaction aspect details
+
+
+
+
+
 
 
 ### E] Image of sprint 1:
