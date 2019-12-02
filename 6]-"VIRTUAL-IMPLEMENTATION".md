@@ -2,7 +2,7 @@
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/chassis_screen.PNG)
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/clamp_screen.PNG)
 ![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/dcmotor_screen.PNG)
-
+![](https://github.com/e-division-2019-2020-odd/Repo-09/blob/master/wheel_screen.PNG)
 
 # B] CIRCUIT DIAGRAM:
 ## SPRINT 1;
