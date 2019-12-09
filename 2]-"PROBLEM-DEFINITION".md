@@ -8,10 +8,10 @@
 |SL.NO.|Questions such as|Answers|Objectives|Functions|Constraints|
 |---|---|---|---|---|---|
 |1|What kind of machine you want ?|A machine loads and unloads goods|✔|||
-|2|What type of goods do you want to load and unload using the machine|Biscuit boxes|✔|||
+|2|What type of goods do you want to load and unload using the machine|match boxes|✔|||
 |3|What should be the size of the machine|It should be 1.5 feet by 1.5 feet by 1.5 feet|||✔|
-|4|What should be the weight of the material that the machine that has to lift|200 gm|||✔|
-|5|What type of material do you want to use to design the machine|Light weighted material like Electromechanical devises|||✔|
+|4|What should be the weight of the material that the machine that has to lift|10 gm|||✔|
+|5|What type of material do you want to use to design the machine|Light weighted material like Electro mechanical devises|||✔|
 |6|What should be the maximum height for lifting the product|7 inches|||✔|
 |7|What should be the quantity which must be loaded or unloaded|In one time, 1 box should be placed||✔||
 |8|Do you want the machine to be automated or manual or semi-automated|It should be automated|✔|||
