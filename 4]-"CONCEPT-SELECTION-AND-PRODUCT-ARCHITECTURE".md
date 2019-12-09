@@ -79,7 +79,14 @@ sprint 1:
 ||Energy|Yes|
 ||Spatial|Yes|
 
+sprint 2:
 
+||Interaction|Vision|
+|----|----|----|
+||Data|Yes|
+|loading and unloading|Material|No|
+||Energy|Yes|
+||Spatial|Yes|
 
 
 
