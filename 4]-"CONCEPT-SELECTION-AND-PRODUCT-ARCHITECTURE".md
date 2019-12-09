@@ -67,6 +67,17 @@
 |4.Control the speed of the machine|Potentiometer|Aurdino|Remote control|Buttons|
 |5.Acknowledgement|Alarm|Beep sound|Light indication|Displaying the message|
 
+sub-system Interaction details
+
+
+sprint 1:
+
+||Interaction|Vision|
+|----|----|----|
+||Data|Yes|
+|Moving|Material|No|
+||Energy|Yes|
+||Spatial|Yes|
 
 
 
